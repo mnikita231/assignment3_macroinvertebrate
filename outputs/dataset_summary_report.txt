@@ -1,0 +1,29 @@
+Macroinvertebrate Dataset Summary
+----------------------------------
+Dataset path: data/stream_macroinvertebrates
+Total classes: 17
+Total images: 2665
+
+Images per class:
+Asellus sp: 294 images
+Baetidae sp: 109 images
+Elmis sp: 45 images
+Ephemerellidae: 68 images
+Erpobdella sp: 107 images
+Gammarus sp: 987 images
+Hydropsychidae sp: 69 images
+Leptophlebiidae sp: 9 images
+Leuctra sp: 19 images
+Limnius sp: 14 images
+Lymnea sp: 33 images
+Nemoura sp: 106 images
+Oligochaeta sp: 134 images
+Sericostomatidae sp: 151 images
+Sialis sp: 19 images
+Simuliidae sp: 374 images
+Sphaerium sp: 127 images
+
+Basic EDA observation:
+The largest class is Gammarus sp with 987 images.
+The smallest class is Leptophlebiidae sp with 9 images.
+This shows that the dataset is imbalanced, which is important for analysis.
